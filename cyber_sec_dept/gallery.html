@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Dept | Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .gallery-item {
+            height: 250px;
+            overflow: hidden;
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            position: relative;
+        }
+
+        .gallery-img-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #0b1221, #050a14);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-img-placeholder {
+            transform: scale(1.1);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            color: var(--primary-cyan);
+            padding: 10px;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+            text-align: center;
+            font-family: var(--font-subheading);
+        }
+
+        .gallery-item:hover .gallery-caption {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-grid"></div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-shield-lock-fill me-2"></i>CS<span
+                    style="color: var(--matrix-green)">_</span>DEPT</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="main.html">Main</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faculty.html">Faculty</a></li>
+                    <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">Achievements</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="achievements.html">Student Awards</a></li>
+                            <li><a class="dropdown-item" href="achievements.html">Faculty Recognition</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="academics.html">Academics</a></li>
+                    <li class="nav-item"><a class="nav-link" href="association.html">Association</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder">
+                        <i class="bi bi-laptop fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Hackathon 2024</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder" style="background: linear-gradient(135deg, #1a2a3a, #050a14);">
+                        <i class="bi bi-people-fill fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Freshers Party</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder" style="background: linear-gradient(225deg, #0f1c2e, #050a14);">
+                        <i class="bi bi-award-fill fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Award Ceremony</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder">
+                        <i class="bi bi-terminal-fill fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Workshop on Linux</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder" style="background: linear-gradient(45deg, #1a2a3a, #050a14);">
+                        <i class="bi bi-building fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Lab Session</div>
+                </div>
+            </div>
+            <div class="col-md-4 col-sm-6">
+                <div class="gallery-item rounded">
+                    <div class="gallery-img-placeholder" style="background: linear-gradient(180deg, #0f1c2e, #050a14);">
+                        <i class="bi bi-controller fs-1 text-muted"></i>
+                    </div>
+                    <div class="gallery-caption">Gaming Night</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center text-lg-start">
+        <div class="container text-center">
+            <div class="text-muted">
+                © 2025 Cyber Security Department. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
